@@ -1,0 +1,10 @@
+#ifndef __KEY_H
+#define __KEY_H
+
+
+uint8_t Key_Getnum(void);
+void Key_Tick(void);
+
+
+
+#endif

@@ -1,0 +1,10 @@
+pid\mpu6050.o: ..\Hardware\MPU6050.c
+pid\mpu6050.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h
+pid\mpu6050.o: ../Drivers/CMSIS/Include/core_cm3.h
+pid\mpu6050.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+pid\mpu6050.o: ../Drivers/CMSIS/Include/cmsis_version.h
+pid\mpu6050.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+pid\mpu6050.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+pid\mpu6050.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h
+pid\mpu6050.o: ..\Hardware\MYI2C.h
+pid\mpu6050.o: ..\Hardware\mpu6050_Reg.h
